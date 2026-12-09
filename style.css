@@ -515,3 +515,170 @@ footer {
         grid-column: 1 / -1;
     }
 }
+
+/* ==================================
+   Latest Video Blogs
+   ================================== */
+
+.latest-videos {
+    background-color: #FFFFFF;
+    padding: 30px 8% 40px;
+}
+
+/* Section Heading */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: normal;
+    letter-spacing: normal;
+    color: var(--espresso);
+}
+
+.section-heading a {
+    color: var(--espresso);
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.section-heading a:hover {
+    text-decoration: underline;
+}
+
+/* Video Grid */
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.video-card {
+    min-width: 0;
+}
+
+/* Video Thumbnails */
+
+.video-thumbnail {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.video-thumbnail img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 7;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.video-thumbnail:hover img {
+    transform: scale(1.05);
+}
+
+/* Play Button */
+
+.play-button {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: rgba(255, 255, 255, 0.9);
+    color: var(--brown);
+
+    border-radius: 50%;
+    font-size: 17px;
+
+    transition: background-color 0.3s;
+}
+
+.video-thumbnail:hover .play-button {
+    background-color: var(--brown);
+    color: #FFFFFF;
+}
+
+/* Video Titles and Descriptions */
+
+.video-card h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: normal;
+    line-height: 1.3;
+    margin-top: 8px;
+}
+
+.video-card p {
+    font-size: 17px;
+    line-height: 1.5;
+    margin-top: 3px;
+    color: #4A3930;
+}
+
+/* Tablet Layout */
+
+@media (max-width: 1000px) {
+
+    .video-grid {
+        gap: 20px;
+    }
+
+    .video-card h3 {
+        font-size: 20px;
+    }
+
+    .video-card p {
+        font-size: 15px;
+    }
+}
+
+/* Mobile Layout */
+
+@media (max-width: 768px) {
+
+    .latest-videos {
+        padding: 30px 6%;
+    }
+
+    .section-heading {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .section-heading a {
+        font-size: 15px;
+    }
+
+    .video-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .video-thumbnail img {
+        aspect-ratio: 16 / 9;
+    }
+
+    .video-card h3 {
+        font-size: 23px;
+    }
+}
