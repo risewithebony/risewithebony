@@ -682,3 +682,158 @@ footer {
         font-size: 23px;
     }
 }
+
+/* ==================================
+   Letters from Ebony Newsletter
+   ================================== */
+
+.newsletter {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.2fr;
+    align-items: center;
+    gap: 30px;
+
+    background: linear-gradient(
+        110deg,
+        #694B37,
+        #51382A
+    );
+
+    color: var(--cream);
+    padding: 30px 5%;
+}
+
+/* Newsletter Branding */
+
+.newsletter-brand {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding-right: 25px;
+    border-right: 1px solid #A88B70;
+}
+
+.newsletter-brand svg {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    color: #E3D4C4;
+}
+
+.newsletter-brand h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: normal;
+    letter-spacing: normal;
+    line-height: 1.2;
+}
+
+/* Newsletter Description */
+
+.newsletter-description p {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Subscription Form */
+
+.newsletter-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+.newsletter-form input {
+    flex: 1;
+    min-width: 150px;
+    width: 100%;
+    padding: 13px 16px;
+    border: 1px solid #E3D4C4;
+    border-radius: 8px;
+    background-color: #F5EFE7;
+    color: var(--espresso);
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.newsletter-form button {
+    background-color: #C5A78D;
+    color: var(--espresso);
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-family: Georgia, serif;
+    font-size: 17px;
+}
+
+.newsletter-form button:hover {
+    background-color: #E3D4C4;
+}
+
+#newsletter-message {
+    width: 100%;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+#newsletter-message:empty {
+    display: none;
+}
+
+/* Footer Styling */
+
+footer {
+    background-color: #2D1B14;
+    color: #E3D4C4;
+    padding: 18px;
+    font-size: 13px;
+}
+
+/* Tablet Layout */
+
+@media (max-width: 1100px) {
+
+    .newsletter {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .newsletter-brand {
+        border-right: none;
+    }
+
+    .newsletter-form {
+        grid-column: 1 / -1;
+    }
+}
+
+/* Mobile Layout */
+
+@media (max-width: 768px) {
+
+    .newsletter {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 35px 6%;
+        gap: 20px;
+    }
+
+    .newsletter-brand {
+        justify-content: center;
+        padding-right: 0;
+    }
+
+    .newsletter-brand h2 {
+        font-size: 28px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    .newsletter-form input,
+    .newsletter-form button {
+        width: 100%;
+    }
+}
