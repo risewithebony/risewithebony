@@ -293,3 +293,112 @@ footer {
         width: 40px;
     }
 }
+
+/* ==================================
+   Homepage Hero Banner
+   ================================== */
+
+.hero {
+    min-height: 380px;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(245, 239, 231, 0.96) 0%,
+            rgba(245, 239, 231, 0.85) 35%,
+            rgba(245, 239, 231, 0.10) 75%
+        ),
+        url("images/hero-background.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding: 40px 14%;
+}
+
+.hero h2 {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    letter-spacing: 4px;
+    font-weight: normal;
+}
+
+.hero h2::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 1px;
+    background-color: var(--brown);
+    margin-top: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: normal;
+    line-height: 1.1;
+    margin: 15px 0;
+    max-width: 750px;
+}
+
+.hero p {
+    font-size: 21px;
+    line-height: 1.4;
+    max-width: 480px;
+}
+
+.hero .button {
+    display: inline-block;
+    background-color: var(--brown);
+    color: var(--white);
+    padding: 12px 30px;
+    margin-top: 20px;
+    border-radius: 6px;
+    font-size: 19px;
+    text-decoration: none;
+}
+
+.hero .button:hover {
+    background-color: var(--espresso);
+}
+
+/* Mobile Homepage Banner */
+
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 450px;
+        padding: 40px 7%;
+
+        background-image:
+            linear-gradient(
+                rgba(245, 239, 231, 0.88),
+                rgba(245, 239, 231, 0.78)
+            ),
+            url("images/hero-background.jpg");
+
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero h2 {
+        font-size: 12px;
+        letter-spacing: 3px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .hero .button {
+        font-size: 16px;
+    }
+}
