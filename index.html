@@ -14,21 +14,78 @@
 
 <body>
 
-    <header>
-        <h1>Rise With Ebony</h1>
-        <p>THE ART OF BECOMING</p>
+    <!-- Navigation Bar -->
+
+    <header class="site-header">
+
+        <a href="index.html" class="brand">
+
+            <svg class="lotus-logo" viewBox="0 0 100 70"
+                 fill="none" stroke="currentColor"
+                 stroke-width="2.5" aria-hidden="true">
+
+                <path d="M50 60 Q20 30 50 5 Q80 30 50 60"/>
+                <path d="M50 60 Q12 48 15 20 Q42 20 50 60"/>
+                <path d="M50 60 Q88 48 85 20 Q58 20 50 60"/>
+                <path d="M50 60 Q20 76 3 48 Q28 36 50 60"/>
+                <path d="M50 60 Q80 76 97 48 Q72 36 50 60"/>
+
+            </svg>
+
+            <div class="brand-text">
+                <span class="brand-name">Rise With Ebony</span>
+                <span class="brand-tagline">THE ART OF BECOMING</span>
+            </div>
+
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="navigation">
+            &#9776;
+        </button>
+
+        <nav class="navigation" id="navigation">
+
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="books.html">Books</a>
+            <a href="diary.html">Open Diary</a>
+            <a href="videos.html">Video Blogs</a>
+            <a href="contact.html">Contact</a>
+
+            <a href="#newsletter" class="subscribe-button">
+                &#9993; Subscribe
+            </a>
+
+        </nav>
+
     </header>
 
+    <!-- Homepage Banner -->
+
     <main>
-        <section>
+
+        <section class="hero">
+
             <h2>A SPACE FOR BECOMING</h2>
 
-            <h1>There is more to you than what you have survived.</h1>
+            <h1>There is more to you<br>
+                than what you have survived.</h1>
 
             <p>Exploring the complexities of life, identity,
-            healing, and the courage to become.</p>
+               healing, and the courage to become.</p>
+
+            <a href="about.html" class="button">
+                Explore My Story &rarr;
+            </a>
+
         </section>
+
     </main>
+
+    <!-- Footer -->
 
     <footer>
         <p>&copy; 2026 Rise With Ebony. All rights reserved.</p>
