@@ -1,0 +1,129 @@
+
+/* Rise With Ebony - Website Styling */
+
+:root {
+    --cream: #F5EFE7;
+    --beige: #E3D4C4;
+    --tan: #C5A78D;
+    --brown: #694B37;
+    --espresso: #2D1B14;
+    --white: #FFFFFF;
+}
+
+/* Reset default spacing */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* General website styling */
+
+body {
+    background-color: var(--cream);
+    color: var(--espresso);
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height: 1.6;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Header */
+
+header {
+    background-color: var(--cream);
+    padding: 20px 5%;
+    border-bottom: 1px solid var(--beige);
+}
+
+header h1 {
+    font-size: 38px;
+    font-weight: normal;
+}
+
+header p {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 5px;
+}
+
+/* Main content */
+
+main {
+    min-height: 70vh;
+}
+
+section {
+    padding: 60px 8%;
+}
+
+section h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: normal;
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+section h2 {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    letter-spacing: 3px;
+    font-weight: normal;
+}
+
+section p {
+    font-size: 20px;
+    max-width: 600px;
+}
+
+/* Buttons */
+
+button,
+.button {
+    background-color: var(--brown);
+    color: var(--white);
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+button:hover,
+.button:hover {
+    background-color: var(--espresso);
+}
+
+/* Footer */
+
+footer {
+    background-color: var(--brown);
+    color: var(--cream);
+    text-align: center;
+    padding: 25px;
+}
+
+/* Mobile devices */
+
+@media (max-width: 768px) {
+    header {
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 40px 6%;
+    }
+
+    section p {
+        font-size: 18px;
+    }
+}
