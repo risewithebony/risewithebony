@@ -837,3 +837,156 @@ footer {
         width: 100%;
     }
 }
+
+/* ==================================
+   Interior Page Banners
+   ================================== */
+
+.page-banner {
+    background: linear-gradient(
+        120deg,
+        #F5EFE7,
+        #E3D4C4
+    );
+
+    text-align: center;
+    padding: 65px 8%;
+}
+
+.eyebrow {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: var(--brown);
+    margin-bottom: 15px;
+}
+
+.page-banner h1 {
+    font-size: clamp(38px, 5vw, 60px);
+    font-weight: normal;
+    margin: 10px 0;
+}
+
+.page-banner p {
+    font-size: 21px;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/* ==================================
+   About the Author
+   ================================== */
+
+.about-section {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    align-items: center;
+    gap: 65px;
+    padding: 70px 12%;
+    background-color: #FFFFFF;
+}
+
+/* Author Photograph */
+
+.author-photo img {
+    display: block;
+    width: 100%;
+    max-height: 550px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px
+                rgba(45, 27, 20, 0.12);
+}
+
+/* Author Biography */
+
+.author-biography h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: normal;
+    letter-spacing: normal;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.author-biography p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.author-biography .button {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* Mission Statement */
+
+.mission-section {
+    background-color: #E3D4C4;
+    text-align: center;
+    padding: 65px 10%;
+}
+
+.mission-section h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: normal;
+    letter-spacing: normal;
+}
+
+.mission-section blockquote {
+    font-family: Georgia, serif;
+    font-size: clamp(25px, 3vw, 36px);
+    font-style: italic;
+    line-height: 1.4;
+    max-width: 800px;
+    margin: 25px auto;
+    color: var(--brown);
+}
+
+.mission-section p {
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 18px;
+}
+
+/* Mobile About Page */
+
+@media (max-width: 768px) {
+
+    .page-banner {
+        padding: 45px 6%;
+    }
+
+    .page-banner p {
+        font-size: 18px;
+    }
+
+    .about-section {
+        grid-template-columns: 1fr;
+        padding: 40px 7%;
+        gap: 35px;
+    }
+
+    .author-photo img {
+        max-height: 450px;
+    }
+
+    .author-biography h2 {
+        font-size: 30px;
+    }
+
+    .author-biography p {
+        font-size: 17px;
+    }
+
+    .mission-section {
+        padding: 45px 7%;
+    }
+
+    .mission-section h2 {
+        font-size: 30px;
+    }
+}
