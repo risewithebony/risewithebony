@@ -1,0 +1,384 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Rise With Ebony</title>
+
+    <meta name="description"
+          content="Connect with Ebony for book inquiries,
+          speaking engagements, interviews, and collaborations.">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <header class="site-header">
+
+        <a href="index.html" class="brand">
+
+            <svg class="lotus-logo" viewBox="0 0 100 70"
+                 fill="none" stroke="currentColor"
+                 stroke-width="2.5" aria-hidden="true">
+
+                <path d="M50 60 Q20 30 50 5 Q80 30 50 60"/>
+                <path d="M50 60 Q12 48 15 20 Q42 20 50 60"/>
+                <path d="M50 60 Q88 48 85 20 Q58 20 50 60"/>
+                <path d="M50 60 Q20 76 3 48 Q28 36 50 60"/>
+                <path d="M50 60 Q80 76 97 48 Q72 36 50 60"/>
+
+            </svg>
+
+            <div class="brand-text">
+
+                <span class="brand-name">
+                    Rise With Ebony
+                </span>
+
+                <span class="brand-tagline">
+                    THE ART OF BECOMING
+                </span>
+
+            </div>
+
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="navigation">
+
+            &#9776;
+
+        </button>
+
+        <nav class="navigation" id="navigation">
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="books.html">Books</a>
+            <a href="diary.html">Open Diary</a>
+            <a href="videos.html">Video Blogs</a>
+            <a href="contact.html" class="active">Contact</a>
+
+            <a href="index.html#newsletter"
+               class="subscribe-button">
+
+                &#9993; Subscribe
+
+            </a>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- Page Banner -->
+
+        <section class="page-banner">
+
+            <span class="eyebrow">
+                EVERY CONVERSATION BEGINS SOMEWHERE
+            </span>
+
+            <h1>Let's Connect</h1>
+
+            <p>
+                Meaningful connections begin with
+                a conversation. Let's start ours.
+            </p>
+
+        </section>
+
+        <!-- Contact Section -->
+
+        <section class="contact-section">
+
+            <!-- Contact Information -->
+
+            <div class="contact-information">
+
+                <span class="eyebrow">
+                    GET IN TOUCH
+                </span>
+
+                <h2>I'd Love to Hear From You</h2>
+
+                <p>
+                    Whether you're a reader, an organization,
+                    a fellow writer, or someone interested
+                    in connecting, this space is for you.
+                </p>
+
+                <p>
+                    Reach out about books, speaking
+                    opportunities, interviews, collaborations,
+                    or general inquiries.
+                </p>
+
+                <div class="contact-category">
+
+                    <h3>Book &amp; Publishing Inquiries</h3>
+
+                    <p>
+                        Questions about Ebony's Open Diary,
+                        future publications, and literary
+                        opportunities.
+                    </p>
+
+                </div>
+
+                <div class="contact-category">
+
+                    <h3>Speaking &amp; Engagements</h3>
+
+                    <p>
+                        Invitations for lectures, interviews,
+                        workshops, panels, and community events.
+                    </p>
+
+                </div>
+
+                <div class="contact-category">
+
+                    <h3>Media &amp; Collaborations</h3>
+
+                    <p>
+                        Podcast appearances, media requests,
+                        partnerships, and creative projects.
+                    </p>
+
+                </div>
+
+                <div class="contact-category">
+
+                    <h3>General Inquiries</h3>
+
+                    <p>
+                        Personal messages, questions,
+                        and other opportunities to connect.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Contact Form -->
+
+            <div class="contact-form-container">
+
+                <h2>Send a Message</h2>
+
+                <p class="contact-form-intro">
+                    Please complete the information below
+                    when message submissions become available.
+                </p>
+
+                <form id="contact-form" class="contact-form">
+
+                    <div class="contact-field">
+
+                        <label for="full-name">
+                            Full Name *
+                        </label>
+
+                        <input type="text"
+                               id="full-name"
+                               name="name"
+                               placeholder="Your full name"
+                               autocomplete="name"
+                               required>
+
+                    </div>
+
+                    <div class="contact-field">
+
+                        <label for="contact-email">
+                            Email Address *
+                        </label>
+
+                        <input type="email"
+                               id="contact-email"
+                               name="email"
+                               placeholder="Your email address"
+                               autocomplete="email"
+                               required>
+
+                    </div>
+
+                    <div class="contact-field">
+
+                        <label for="organization">
+                            Organization (Optional)
+                        </label>
+
+                        <input type="text"
+                               id="organization"
+                               name="organization"
+                               placeholder="Organization or company">
+
+                    </div>
+
+                    <div class="contact-field">
+
+                        <label for="subject">
+                            Inquiry Type *
+                        </label>
+
+                        <select id="subject"
+                                name="subject"
+                                required>
+
+                            <option value="" disabled selected>
+                                Select an inquiry type
+                            </option>
+
+                            <option value="General Inquiry">
+                                General Inquiry
+                            </option>
+
+                            <option value="Book Inquiry">
+                                Book &amp; Publishing Inquiry
+                            </option>
+
+                            <option value="Speaking Engagement">
+                                Speaking Engagement
+                            </option>
+
+                            <option value="Podcast Interview">
+                                Podcast or Interview
+                            </option>
+
+                            <option value="Media Request">
+                                Media Request
+                            </option>
+
+                            <option value="Collaboration">
+                                Collaboration
+                            </option>
+
+                            <option value="Other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="contact-field">
+
+                        <label for="message">
+                            Your Message *
+                        </label>
+
+                        <textarea id="message"
+                                  name="message"
+                                  rows="6"
+                                  placeholder="Tell me how we can connect..."
+                                  required></textarea>
+
+                    </div>
+
+                    <button type="submit"
+                            class="contact-submit"
+                            disabled>
+
+                        Send Message &rarr;
+
+                    </button>
+
+                    <p class="contact-form-note">
+                        Message submissions are coming soon.
+                        This form is not currently accepting messages.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- Social Media Section -->
+
+        <section class="social-section">
+
+            <span class="eyebrow">
+                BEYOND THE WEBSITE
+            </span>
+
+            <h2>Follow the Journey</h2>
+
+            <p>
+                Stay connected through social media
+                for reflections, updates, conversations,
+                and moments of becoming.
+            </p>
+
+            <div class="social-platforms">
+
+                <span>Instagram</span>
+
+                <span>Facebook</span>
+
+                <span>YouTube</span>
+
+                <span>TikTok</span>
+
+            </div>
+
+            <p class="social-note">
+                Official social media links coming soon.
+            </p>
+
+        </section>
+
+        <!-- Newsletter Section -->
+
+        <section class="contact-closing">
+
+            <span class="eyebrow">
+                LETTERS FROM EBONY
+            </span>
+
+            <h2>Let's Stay Connected</h2>
+
+            <p>
+                Thoughts, reflections, updates, and
+                exclusive writing delivered to your inbox
+                when our newsletter launches.
+            </p>
+
+            <a href="index.html#newsletter"
+               class="booking-button">
+
+                Explore the Newsletter &rarr;
+
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            &copy; 2026 Rise With Ebony.
+            All rights reserved.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
