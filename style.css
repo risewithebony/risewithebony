@@ -996,7 +996,29 @@ footer {
     padding: 70px 14%;
     background-color: #FFFFFF;
 }
+/* Volume II Book Layout */
 
+.book-section.volume-two {
+    background-color: #F5EFE7;
+}
+
+@media (min-width: 1024px) {
+
+    .book-section.volume-two {
+        grid-template-columns: 1.5fr 1fr;
+    }
+
+    .volume-two .book-cover {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .volume-two .book-details {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+}
 /* Book Cover */
 
 .book-cover {
