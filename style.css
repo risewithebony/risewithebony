@@ -2398,3 +2398,95 @@ footer {
         font-size: 14px;
     }
 }
+
+/* ========================================
+   Book Synopsis Styling
+   ======================================== */
+
+.book-subtitle {
+    color: #694B37;
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.book-synopsis {
+    margin: 25px 0;
+    border: 1px solid #C5A78D;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.book-synopsis summary {
+    background-color: #E3D4C4;
+    color: #2D1B14;
+    padding: 15px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+.book-synopsis summary::-webkit-details-marker {
+    display: none;
+}
+
+.book-synopsis summary::after {
+    content: "+";
+    font-size: 22px;
+}
+
+.book-synopsis[open] summary::after {
+    content: "\2212";
+}
+
+.book-synopsis summary:hover {
+    background-color: #C5A78D;
+}
+
+.book-synopsis summary:focus-visible {
+    outline: 2px solid #694B37;
+    outline-offset: -3px;
+}
+
+.synopsis-content {
+    padding: 25px;
+    background-color: #FFFFFF;
+    color: #2D1B14;
+}
+
+.synopsis-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.synopsis-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* Mobile Synopsis Styling */
+
+@media (max-width: 768px) {
+
+    .book-subtitle {
+        font-size: 17px;
+    }
+
+    .book-synopsis summary {
+        padding: 14px 16px;
+    }
+
+    .synopsis-content {
+        padding: 18px;
+    }
+
+    .synopsis-content p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+}
