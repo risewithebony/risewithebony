@@ -2490,3 +2490,50 @@ footer {
         line-height: 1.7;
     }
 }
+
+/* ========================================
+   Memoir Series Introduction
+   ======================================== */
+
+.memoir-intro {
+    background-color: #F5EFE7;
+    padding: 55px 10%;
+    text-align: center;
+    border-bottom: 1px solid #E3D4C4;
+}
+
+.memoir-intro .eyebrow {
+    color: #694B37;
+}
+
+.memoir-intro h2 {
+    font-size: 38px;
+    color: #2D1B14;
+    margin: 15px 0 20px;
+}
+
+.memoir-intro p {
+    max-width: 850px;
+    margin: 0 auto;
+    font-size: 19px;
+    line-height: 1.9;
+    color: #2D1B14;
+}
+
+/* Mobile Memoir Introduction */
+
+@media (max-width: 768px) {
+
+    .memoir-intro {
+        padding: 40px 6%;
+    }
+
+    .memoir-intro h2 {
+        font-size: 30px;
+    }
+
+    .memoir-intro p {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+}
